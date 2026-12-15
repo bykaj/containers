@@ -3,7 +3,7 @@ experimental = true
 
 [tools]
 gh = "2.107.0"
-"github:immanuwell/dockerfile-roast" = "1.8.0"
+"github:immanuwell/dockerfile-roast" = "1.9.0"
 go = "1.27.5"
 jq = "1.8.2"
 shellcheck = "0.12.0"
